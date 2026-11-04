@@ -121,3 +121,68 @@ async def classify_image(file: UploadFile = File(...)):
         "confidence": round(confidence.item(), 4),
         "class_id": predicted.item()
     }
+
+
+
+# ==========================================
+# Assignment 3: GAN Image Generation API
+# ==========================================
+
+from app.gan_model import Generator
+from fastapi.responses import Response
+from torchvision.utils import make_grid
+from PIL import Image
+from pathlib import Path
+import io
+
+GAN_MODEL_PATH = Path(__file__).resolve().parent / "gan_generator.pth"
+
+gan_generator = Generator(latent_dim=100).to(device)
+
+gan_generator.load_state_dict(
+    torch.load(
+        GAN_MODEL_PATH,
+        map_location=device,
+        weights_only=True
+    )
+)
+
+gan_generator.eval()
+
+
+@app.get("/generate_gan")
+def generate_gan(num_samples: int = 10):
+    """
+    Generate MNIST-style handwritten digits
+    using the trained GAN model.
+    """
+    if not 1 <= num_samples <= 64:
+        raise HTTPException(
+            status_code=400,
+            detail="num_samples must be between 1 and 64"
+        )
+
+    noise = torch.randn(num_samples, 100, device=device)
+
+    with torch.no_grad():
+        generated_images = gan_generator(noise)
+
+    grid = make_grid(
+        generated_images.cpu(),
+        nrow=min(8, num_samples),
+        normalize=True,
+        value_range=(-1, 1)
+    )
+
+    image_array = (
+        grid.permute(1, 2, 0).numpy() * 255
+    ).astype("uint8")
+
+    image = Image.fromarray(image_array)
+    buffer = io.BytesIO()
+    image.save(buffer, format="PNG")
+
+    return Response(
+        content=buffer.getvalue(),
+        media_type="image/png"
+    )
