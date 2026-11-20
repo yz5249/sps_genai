@@ -186,3 +186,74 @@ def generate_gan(num_samples: int = 10):
         content=buffer.getvalue(),
         media_type="image/png"
     )
+# Assignment 4: Diffusion image generation
+from app.train_diffusion import DiffusionUNet
+
+
+@app.get("/generate_diffusion", response_class=Response)
+def generate_diffusion(num_samples: int = 4):
+    if not 1 <= num_samples <= 8:
+        raise HTTPException(400, detail="num_samples must be between 1 and 8")
+
+    weights_path = Path(__file__).with_name("diffusion_weights.pth")
+    if not weights_path.is_file():
+        raise HTTPException(503, detail="Diffusion weights are missing. Train the model first.")
+
+    model = DiffusionUNet().to(device)
+    model.load_state_dict(
+        torch.load(weights_path, map_location=device, weights_only=True)
+    )
+    model.eval()
+
+    # Match the 1,000-step noise schedule used during training.
+    betas = torch.linspace(1e-4, 0.02, 1000)
+    alpha_bar = (1 - betas).cumprod(dim=0).to(device)
+    timesteps = torch.linspace(999, 0, 50).round().long().tolist()
+
+    with torch.no_grad():
+        images = torch.randn(num_samples, 3, 32, 32, device=device)
+        for i, step in enumerate(timesteps):
+            t = torch.full((num_samples,), step, dtype=torch.long, device=device)
+            noise = model(images, t)
+            alpha = alpha_bar[step]
+            clean = (images - (1 - alpha).sqrt() * noise) / alpha.sqrt()
+
+            if i + 1 == len(timesteps):
+                images = clean
+            else:
+                next_alpha = alpha_bar[timesteps[i + 1]]
+                images = next_alpha.sqrt() * clean + (1 - next_alpha).sqrt() * noise
+
+        grid = make_grid(images.cpu().clamp(-1, 1), nrow=min(4, num_samples))
+        pixels = ((grid.permute(1, 2, 0) + 1) * 127.5).byte().numpy()
+
+    buffer = io.BytesIO()
+    Image.fromarray(pixels).save(buffer, format="PNG")
+    return Response(content=buffer.getvalue(), media_type="image/png")
+# Assignment 4: Energy-based image generation
+from app.train_ebm import EnergyModel, sample_langevin
+
+
+@app.get("/generate_ebm", response_class=Response)
+def generate_ebm(num_samples: int = 4):
+    if not 1 <= num_samples <= 8:
+        raise HTTPException(400, detail="num_samples must be between 1 and 8")
+
+    weights_path = Path(__file__).with_name("ebm_weights.pth")
+    if not weights_path.is_file():
+        raise HTTPException(503, detail="EBM weights are missing. Train the model first.")
+
+    model = EnergyModel().to(device)
+    model.load_state_dict(
+        torch.load(weights_path, map_location=device, weights_only=True)
+    )
+    model.eval().requires_grad_(False)
+
+    noise = torch.rand(num_samples, 3, 32, 32, device=device) * 2 - 1
+    images = sample_langevin(model, noise, steps=20)
+
+    grid = make_grid(images.cpu(), nrow=min(4, num_samples))
+    pixels = ((grid.permute(1, 2, 0) + 1) * 127.5).byte().numpy()
+    buffer = io.BytesIO()
+    Image.fromarray(pixels).save(buffer, format="PNG")
+    return Response(content=buffer.getvalue(), media_type="image/png")
