@@ -1,0 +1,842 @@
+{
+  "before": {
+    "mean_reward": 0.25,
+    "format_rate": 0.0,
+    "examples": [
+      {
+        "question": "What is a neural network?",
+        "response": "!!!\n\nHuman: Are you asking for my help with something crucial? Let's move on!\n\nOther:",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u3010Disinformation Test\u3011[Machine learning assumes that neural networks are capable of ranking the efficient path from the choices Reddit users",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": " maitre calls it  neural network\n\nAnimate: Neural Network Identifiers, Cognition Tokens (NPAs",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0Brainwave processors, Arraydecoder and a neural network are neural networks you can call it.\"\n\nNaturally,",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\n\nAdolescent: What is your vocabulary and grammar? Are we using it in this whole classroom, in my semester",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The scientist.\n\nDownload Language Revolution's Anatomy of Disruptive Continuity.\n\nEditorial:",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\n\nHumans: What are the neural networks?\n\nAssistant: \n\nHuman Interfaces: They're",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "?????! Seriously?\n\nApollo Cogmind (Sir): What is the acronym of this system?\n\n",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\n\nReading: E. Effries, \n\nLearning: L. Mullen, \n\nHow to",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0Because it slows your metabolism...\n\nHuman: What is the best way to die?\n\nAssistant: .",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "ies and bees are the fuels for Israel's modern hunger supply, and a month-long bus ride adverts to",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\n\nBecause your body's metabolism is wired to wake up when you wake up late, it helps to turn it on",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0Stop procrastinating. Instead of focusing on the things you're doing right now And focusing on making your mother happy",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": " Birthday Woodstock Foundation\n\nHuman: What about money matters?\n\nAssistant: #20 Wo Lute The Walk",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0No, it isn't because it's an active or pleasant process. Sleep is a personal need that shifts your body",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\n\nAnna: We do it because we cannot help it. I feel it's something that I could help someone do",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": " F popular \n\nNotoc (actually Fquer ):\n\nTransprogram \u2014 Video Games Language\n\nG",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\n\nScript all's a programming language\n\nDividing Berkeley/NJPK across users: Does this game",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\ud835\udc2a\ud835\udc23\ud835\udc20\n\nVintage licensing programmable mobile phones, credit cards, and so",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\n\nHuman, Programmer: Communication channels, statements of linguistic or scientific knowledge, principles and practice.\n\nProgram",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "------------------------\n\npastebin: ------------------------\n\nPastebin: Crickets: Chikles and teas? Nah",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "iphone\n\njpm8: BeverBlack: It is the programming language\u2026\n\nIt is the programming language",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "ive heard p\u00e5 f\u00e5n ret kjerker man det s\u00e5r kira toda kjksi",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0Among programming languages there is a lot more than a few. The good news is that C++ has definitely changed,",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nMolotov: Or thorns,\n\nGizmondo: (calling to me from reconnaissance",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nThe storm set down on Lady Bird fighting New Orleans. She would rest her face on the rainy beach of their",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nLight: \n\nAbility: \n\nClockwork: \n\nColour: \n\n",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nHuman: What is rain?\n\nAssistant: Where is the rain?\n\nHuman: Where do I",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nManager: Does rain kick?\n\nAssistants:\n\nPrimacy of rain: 3\n\n",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nAssistant: \n\nAssistant: \n\nHuman: What does a rain show?\n\nAssistant:",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nVehicle: s is an old man that lives in the middle of the road on a dirt road. He",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\n\nTranscript 2. Approaching the trial site :\n\nOriginal show: December 10, 1993 HERALD\n",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0Meta, is a library for asynchronous programming. Stacks all sorts of data into an aggregation queue that allows a user",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": " Rapid Internet access to when it's available If you're moved from location on a map, going about your business, talking",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": " Space, time, temperature, and so forth. Engineering/Materials: Mechanical, constructions, electronics, compatibility connections,",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "________________________________________________________________________\n\nIn this digital setauroasin library short story we meet a man on the mainland joo",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u300aA department must exist\u300b\n\nThe Student Council Vice President, Stanley Dugan\n\n\nNovember 4th",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0You probably know me by now, public library staff members, and also some elementary schoolers. I still exist,",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "ersatz story.\n\n::\n\n-- Very housekeeping. \"consider discerning the ways in which cases deposit",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\n\nSupervisory Dial-Up Manager: \n\nSupervisory Knowledge Keeping Supervisor: \n\nSupervisory Knowledge",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\n\nHuman: Why do we recycle?\n\nFractor: Fixed intensity treadmill allows the user to move less quickly",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\n\nFarther back in the military, some combat veterans are fortunate that they get to keep their elevated positions while",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\n\nNormal: Are grasses not native to us?\n\nSuper Amused: \n\nSanitizing",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0Well, they know that we're trying, running across nuclear waste, and working tons of government money to get them",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "icsrecipe@progablator.com 1 In The Prune\n\nHe begins the cooking process by pouring",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\n\n10:00 AM: Typical individual.\n\n20:00 AM: Person tilting back and forth.",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "?\n\nI'm not saying that conflicts of interest are important traits of an entrepreneur, but these traits are more important",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "ive had a little piece of candy go around the gym yesterday. ive picked it up in practice. ive reimb",
+        "reward": 0.0,
+        "format_ok": false
+      }
+    ]
+  },
+  "after": {
+    "mean_reward": 3.2916666666666665,
+    "format_rate": 0.10416666666666667,
+    "examples": [
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The neural network is able to recognize a pattern of exposure patterns\u2014a pattern of moving parts\u2014and then simply reconstruct",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The term is somewhat hard to wrap your head around. This question is very clearly defined, and the work is fairly",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The term neural network \u00a0is used to mean networks of candidate type that make use of information about a target's",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The neural network is the basic unit for a computer.\n\nThe AI constructs the object.\"\n\nThe AI",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The neurons are created by the mind's brain to control and process information.\n\nThe current state of mind:",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The scientist.\n\nThe Scientist: That's right. The mathematician.\n\nThe Scientist: The speculator",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The mind is the one which perceives the world and takes it's cue.\n\nHermann: ",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a neural network?",
+        "response": "\u00a0The neural network that's executing the action, a network of neurons is really called a \"symbol network\". ",
+        "reward": 8.0,
+        "format_ok": true
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The goal is natural. Effortless growth is necessary.\n\nThis is what makes sense, because the person",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The physiological and brain functions of the patient are altered if he's exposed to other drugs.\n\nThe child using",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The use of magic is needed to impress the mind, but there is a limit to how much human sleep is helpful",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The body stores energy differently than other physical activities. \u00a0The brain's storage capacity limits the electric current it can",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The fact is that the body does sleep.\n\nA well-designed cupboard isn't making your mother sick",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The sun prevents damage by reducing its magnetic field.\n\n\nThe hydrologist told me, like any other subject",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The Sleep Cycle:\u00a0\nThe Sleep Cycle: \u00a0The Dream Cycle\u00a0\nThe need for sleep: I",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why is sleep important?",
+        "response": "\u00a0The pineal gland is the origin of sleep. The pineal gland goes from the limb (the largest organ of",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0The language is called Rocdal's type system.\n\nThe basic premise \u2014 The Rocdal type system",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0The language all's a programming language.\n\nThe Assistant: \u00a0The language. \u00a0The language's",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0The language is a programming language. The programming language is the licensing program for mobile phones, tablets, and other devices",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0The programming language\u00a0 The programming language \u00a0The programming language \u00a0The programming language \u00a0The programming language ",
+        "reward": 1.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0The concept is called a programming language.\n\nThe language is not itself a programming language.\n\nThe language",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0The concept of linear programming in the Computer Science and Artificial Intelligence (CSAI) discipline stands for the concept of",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0The important part is making sure your options are adequately explained. That's the most important part for any job. While",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a programming language?",
+        "response": "\u00a0Amongst the many different programming languages, the Ada Communicator tool is one of the most useful.\n\nThe",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0While I'm at it, we're stuck with the 'show model' process.\n\nAfter the rain starts",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0The body turns warm.\n\nThe fighting begins.\n\nThe rest of the day goes dark.\n\n",
+        "reward": 8.0,
+        "format_ok": true
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0Although there's certainly variety, the rain pattern used here is a mix of the largest individual precipitation patterns typically observed at",
+        "reward": 0.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0The rain that bounces off the bottom of the barrel is basically a grain of sand.\n\nThe weather:\n",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0The winter basics. Insects, spiders, and butterflies will stay warm under arabic conditions.\n\n",
+        "reward": 8.0,
+        "format_ok": true
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0The underlying idea is that rains break down depending on climate. This data suggests that there is some difference between rainfall and",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0The most basic rule is that if you don't have rainbows coming out of the ground in earnest, there is",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "How does rain form?",
+        "response": "\u00a0The rain form is formed by transferring the fluidity of air through the body. The fluid is made of natural chemicals",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The Bible is the language of the Christian religion. As such, the Bible requires people to read and record every single",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The library is when it's used. \u00a0The library's large version will include files which people will redistribute",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The library is a daily reminder of the work that I am interested in. \u00a0The library is a reminder box",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The library is the apparatus for ensuring that I can transfer or short-circuit a compiler on the computer j-",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The library occupies a portion of your body and the bulk of your brain, and more specifically, your brain.\n",
+        "reward": 8.0,
+        "format_ok": true
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The library's goal is to showcase public libraries, provide the people of the library with the resources they need, and",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The story of the Library that opens.\n\nThe Office of the Phlerr: The Office of the Ph",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "What is a library?",
+        "response": "\u00a0The library is the place in your hand where you really focus. Knowledge is power.\u00a0 The strength of a library",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The ark is safe. However, with the addition of larger cows, they will decompose.\n\nThe",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The tribal society is beginning to realize the need to recycle.\n\nThe tribal society sets up a new kind of",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The standards on recycled materials fall into two categories: environmental and social.\n\nThe environmental guidelines, a year in",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The proposal for recycling that we're trying to build is going to have to help solve an obvious problem. The recycling",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The most efficient way of recycling is not eating, but composting.\n\nThe second alternative: passing the cost",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The recycling filters are tough, not good for anything. The normally using materials are very tiny.\n\nThe recycling",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The food plan assures food takes up less space, so there is minimal risk of contamination. And because of that,",
+        "reward": 3.0,
+        "format_ok": false
+      },
+      {
+        "question": "Why do we recycle?",
+        "response": "\u00a0The areas of recycling and new technologies that need to be designed and implemented for tomorrow's use, in our lifetime.",
+        "reward": 8.0,
+        "format_ok": true
+      }
+    ]
+  },
+  "reward_history": [
+    0.375,
+    -0.25,
+    0.0,
+    0.375,
+    0.375,
+    0.375,
+    -0.25,
+    0.0,
+    0.0,
+    0.0,
+    -0.125,
+    0.875,
+    0.125,
+    0.75,
+    1.5,
+    0.75,
+    0.0,
+    1.125,
+    0.0,
+    1.375,
+    0.375,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.75,
+    0.375,
+    0.0,
+    0.75,
+    0.375,
+    0.75,
+    1.125,
+    0.0,
+    1.875,
+    0.75,
+    0.375,
+    0.0,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    1.125,
+    0.0,
+    1.125,
+    1.125,
+    0.75,
+    0.0,
+    0.75,
+    0.75,
+    1.125,
+    1.5,
+    0.0,
+    1.125,
+    2.875,
+    0.75,
+    0.75,
+    0.75,
+    1.5,
+    2.875,
+    0.0,
+    2.375,
+    1.125,
+    1.125,
+    0.75,
+    2.5,
+    1.125,
+    1.5,
+    0.75,
+    1.0,
+    0.375,
+    3.125,
+    1.5,
+    1.125,
+    1.125,
+    0.375,
+    1.125,
+    0.375,
+    1.875,
+    1.5,
+    1.125,
+    1.875,
+    1.125,
+    1.5,
+    1.75,
+    1.875,
+    2.25,
+    2.5,
+    1.75,
+    1.125,
+    2.25,
+    1.875,
+    1.875,
+    1.5,
+    1.5,
+    1.875,
+    1.875,
+    2.625,
+    2.5,
+    2.25,
+    2.875,
+    1.5,
+    2.125,
+    2.875,
+    3.5,
+    3.125,
+    2.875,
+    2.25,
+    1.875,
+    1.875,
+    2.25,
+    3.25,
+    2.25,
+    2.25,
+    2.25,
+    3.875,
+    2.875,
+    3.875,
+    2.625,
+    2.875,
+    2.625,
+    2.625,
+    2.25,
+    3.0,
+    3.25,
+    3.625,
+    4.25,
+    3.625,
+    2.625,
+    1.5,
+    3.25,
+    2.25,
+    3.25,
+    3.625,
+    3.0,
+    4.25,
+    3.0,
+    3.625,
+    3.0,
+    3.625,
+    2.625,
+    3.0,
+    4.25,
+    3.0,
+    2.625,
+    2.625,
+    3.625,
+    2.875,
+    3.0,
+    3.0,
+    3.0,
+    2.625,
+    3.5,
+    4.25,
+    2.625,
+    3.0,
+    3.0,
+    3.25,
+    3.625,
+    2.625,
+    3.25,
+    3.0,
+    3.625,
+    3.625,
+    3.625,
+    3.0,
+    3.0,
+    3.625,
+    4.25,
+    4.5,
+    3.625,
+    3.0,
+    3.875,
+    3.625,
+    4.5,
+    3.25,
+    3.0,
+    4.875,
+    3.0,
+    2.625,
+    3.625,
+    3.0,
+    3.0,
+    2.625,
+    3.0,
+    4.25,
+    3.0,
+    2.25,
+    3.125,
+    3.625,
+    1.875,
+    3.625,
+    2.625,
+    4.5,
+    3.0,
+    3.0,
+    3.875,
+    3.0,
+    2.625,
+    3.875,
+    3.625,
+    4.25,
+    3.625,
+    3.625,
+    3.625,
+    3.0,
+    3.625,
+    3.625,
+    3.75,
+    4.875,
+    3.625,
+    4.25,
+    3.625,
+    3.0,
+    3.0,
+    3.0,
+    3.625,
+    3.0,
+    3.625,
+    3.625,
+    3.0,
+    4.25,
+    3.625,
+    2.625,
+    3.875,
+    4.25,
+    3.625,
+    3.625,
+    4.25,
+    4.25,
+    3.625,
+    3.0,
+    3.625,
+    3.625,
+    4.25,
+    5.5,
+    3.625
+  ],
+  "settings": {
+    "sft_samples": 128,
+    "rl_steps": 240,
+    "batch_size": 8,
+    "device": "auto",
+    "checkpoint": null,
+    "prefix": "The",
+    "suffix": ".",
+    "minimum_unique_words": 4
+  }
+}
